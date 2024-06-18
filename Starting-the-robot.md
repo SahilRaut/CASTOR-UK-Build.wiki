@@ -1,1 +1,1 @@
-Here is how you can plug in the robot and Power/Boot it up
+.
