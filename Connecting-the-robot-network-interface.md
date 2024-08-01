@@ -17,6 +17,13 @@
 ![image](https://github.com/SahilRaut/CASTOR-UK-Build/assets/66782904/b3141de3-028c-4c08-9e7d-7f29dc7477fc)
 
 
+- Enter Password:
+![image](https://github.com/user-attachments/assets/915279b9-8757-41c3-af04-0ea5ddf68f93)
+```
+Password: admin
+```
+
+
 
 > [!TIP]
 > Use this command to run the orchestrator: roslaunch orchestrator orchestrator.launch
