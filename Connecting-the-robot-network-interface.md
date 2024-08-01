@@ -7,3 +7,7 @@
 - Wifi name: CASTOR
 
   Password: CastorRobot#
+
+
+> [!TIP]
+> use this command to run the orchestrator: roslaunch orchestrator orchestrator.launch
