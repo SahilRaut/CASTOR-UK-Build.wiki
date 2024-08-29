@@ -24,6 +24,7 @@ To begin working with CASTOR, please refer to the following guides:
 - [Connecting the Robot Network Interface](https://github.com/SahilRaut/CASTOR-UK-Build/wiki/Connecting-the-robot-network-interface)
 - [Components Used](https://github.com/SahilRaut/CASTOR-UK-Build/wiki/Components-used)
 - [Errors and Fixes](https://github.com/SahilRaut/CASTOR-UK-Build/wiki/Errors-and-Fixes)
+- [Software-Backups](https://github.com/SahilRaut/CASTOR-UK-Build/wiki/Software-Backups)
 
 ## System Architecture
 ### Software Architecture
