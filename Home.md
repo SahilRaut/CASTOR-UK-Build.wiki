@@ -8,6 +8,7 @@ CASTOR (CompliAnt SofT RobOtics) is an open-source humanoid robot designed for m
 
 CASTOR is a cutting-edge robotics platform that combines advanced hardware components with a flexible software architecture. It's designed to be accessible, replicable, and adaptable for various research purposes in the field of human-robot interaction.
 
+![Picture3](https://github.com/user-attachments/assets/c9627807-1f02-489c-bd03-e2c3446e0a2a)
 ## Key Features
 
 - Expressive face with OLED screens and servo-controlled features
