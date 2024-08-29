@@ -77,7 +77,7 @@ We welcome contributions to the CASTOR project! Whether you're improving documen
 
 ## License
 
-The CASTOR project is open-source and available under the [MIT License](LICENSE.md).
+The CASTOR project is licensed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License based on a work at https://doi.org/10.3390/act9030091
 
 ## Acknowledgments
 
