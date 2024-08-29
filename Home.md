@@ -55,7 +55,7 @@ CASTOR's hardware setup includes:
 - Custom power distribution board
 - Elastic filament tensioning system for joint stability
 
-![Hardware Components](https://github.com/user-attachments/assets/de9e2855-8b06-4e10-bbfa-2bf16cc6aa9b)
+![Hardware Components](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/imagen_mod_page-0001.jpg)
 
 ## Recent Improvements
 
