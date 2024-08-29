@@ -26,7 +26,6 @@ To begin working with CASTOR, please refer to the following guides:
 - [Errors and Fixes](https://github.com/SahilRaut/CASTOR-UK-Build/wiki/Errors-and-Fixes)
 
 ## System Architecture
-
 ### Software Architecture
 CASTOR's software is built on the Robot Operating System (ROS) framework. The system consists of two main components:
 
@@ -43,7 +42,7 @@ CASTOR's software is built on the Robot Operating System (ROS) framework. The sy
 2. Desktop (PC):
    - OpenMV node for vision processing
 
-![Software Architecture Diagram](https://github.com/YourUsername/CASTOR-Robot/raw/main/images/software_architecture.png)
+![Software Architecture Diagram](https://github.com/user-attachments/assets/d1bbdbed-ec48-4b53-b17e-66d129a029e3)
 
 ### Hardware Architecture
 
@@ -56,7 +55,7 @@ CASTOR's hardware setup includes:
 - Custom power distribution board
 - Elastic filament tensioning system for joint stability
 
-![Hardware Components](https://github.com/YourUsername/CASTOR-Robot/raw/main/images/hardware_components.png)
+![Hardware Components](https://github.com/user-attachments/assets/de9e2855-8b06-4e10-bbfa-2bf16cc6aa9b)
 
 ## Recent Improvements
 
